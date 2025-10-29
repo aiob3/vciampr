@@ -51,8 +51,8 @@ This section provides a complete guide to setting up the project for local devel
 **Installation & Setup:**
 ```bash
 # 1. Clone the repository from GitHub
-git clone https://github.com/chakssp/vciampro.git
-cd vciampro
+git clone https://github.com/chakssp/vciampr.git
+cd vciampr
 
 # 2. Install all project dependencies
 pnpm install
